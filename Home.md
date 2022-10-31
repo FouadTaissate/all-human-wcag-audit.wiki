@@ -19,6 +19,11 @@ Hieronder zie je de lighthouse score van de website van kruidvat:
 Background and foreground colors do not have a sufficient contrast ratio.
 
 Achter- en voorgrond kleuren hebben een te lage contrast ratio.
+Een voorbeeld hiervan is dit:
+
+![image](https://user-images.githubusercontent.com/112860051/199031860-adcfecb5-9cb8-408f-a13d-0091055f0094.png)
+
+Zoals je ziet is het woord 'mondverzorging' moeilijk te lezen zodra het door het plaatje heen gaat.
 
 **Names and Labels**
 
